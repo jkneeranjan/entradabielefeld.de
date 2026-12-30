@@ -1,0 +1,10 @@
+# Backup hosting on Render (static site, free). The website itself is plain HTML, nothing to build.
+services:
+  - type: web
+    name: entradabielefeld
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: .
+    pullRequestPreviewsEnabled: false
+    domains:
+      - entradabielefeld.de
